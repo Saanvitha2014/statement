@@ -1,0 +1,5 @@
+print (" I am happy today!")
+print (" I have a pet. ")
+print (" I like cake!")
+print (" I like flowers.")
+print (" I like coding.")
